@@ -40,7 +40,7 @@ ImgCrunch is an extremely fast, parallel image processing command-line tool (CLI
 
 **Recommended — [pipx](https://pipx.pypa.io)**, which puts `imgcrunch` on your `PATH` in its own environment:
 ```bash
-git clone https://github.com/ralksta/imgcrunch.git
+git clone https://github.com/phareworks/imgcrunch.git
 pipx install './imgcrunch[all]'
 imgcrunch --version
 ```
